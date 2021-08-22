@@ -14,6 +14,7 @@ https://dl.google.com/android/repository/android-ndk-r22-linux-x86_64.zip
 export ANDROID_NDK_ROOT=/home/fang/frida-build/android-ndk-r22
 export PATH=$ANDROID_NDK_ROOT:$PATH
 
+make -f Makefile.toolchain.mk
 
 sudo apt-get install flex bison
 sudo apt-get install gawk
