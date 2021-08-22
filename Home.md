@@ -37,6 +37,8 @@ git submodule update --init --recursive
 
 git clone --branch 14.2.18 https://github.com/frida/frida.git
 
+releng/generate-version-header.py  报错没有版本头文件
+
 releng/setup-env.sh 下载官方编译好的工具链 和 sdk
 
 patch：
