@@ -1,3 +1,7 @@
+https://blog.seeflower.dev/archives/16/
+https://bbs.pediy.com/thread-265418.htm
+
+
 sudo apt-get install texinfo
 
 sudo apt-get install build-essential curl git lib32stdc++-9-dev libc6-dev-i386 nodejs npm python3-dev python3-pip
